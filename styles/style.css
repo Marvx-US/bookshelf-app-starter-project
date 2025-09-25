@@ -1,0 +1,265 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Quicksand", sans-serif;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+body {
+  background: linear-gradient(135deg, #fff0f5, #ffffff, #ffe4ec);
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 2.4rem;
+  color: #e75480;
+  text-shadow: 1px 1px 4px rgba(231, 84, 128, 0.25);
+}
+
+/* Section */
+main section {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 22px;
+  margin-bottom: 25px;
+  border-radius: 14px;
+  box-shadow: 0 6px 14px rgba(231, 84, 128, 0.15);
+  backdrop-filter: blur(6px);
+}
+
+main h2 {
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+  color: #d6336c;
+  border-left: 5px solid #e75480;
+  padding-left: 10px;
+}
+
+/* Form */
+form div {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #444;
+}
+
+input[type="text"],
+input[type="number"] {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  width: 100%;
+  font-size: 1rem;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus {
+  border-color: #e75480;
+  outline: none;
+  box-shadow: 0 0 6px rgba(231, 84, 128, 0.35);
+}
+
+/* CheckBox */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 26px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ddd;
+  border-radius: 26px;
+  transition: 0.4s;
+}
+
+.slider::before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.4s;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Checked */
+.switch input:checked + .slider {
+  background-color: #e75480; /* soft pink */
+  box-shadow: 0 0 8px rgba(231, 84, 128, 0.5);
+}
+
+.switch input:checked + .slider::before {
+  transform: translateX(24px);
+}
+
+/* Hover efek */
+.slider:hover {
+  box-shadow: 0 0 8px rgba(231, 84, 128, 0.4);
+}
+
+/* Button */
+button {
+  background: linear-gradient(135deg, #e75480, #f48fb1);
+  color: white;
+  border: none;
+  padding: 15px 18px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 15px;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #d6336c, #ec407a);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(214, 51, 108, 0.3);
+}
+
+/* Book Item  */
+[data-testid="bookItem"] {
+  background: linear-gradient(135deg, #fff5f7, #ffe4ec);
+  border: 1px solid #f8d7da;
+  padding: 16px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+[data-testid="bookItem"]:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 14px rgba(231, 84, 128, 0.25);
+}
+
+[data-testid="bookItemTitle"] {
+  font-size: 1.25rem;
+  color: #c2185b;
+}
+
+[data-testid="bookItemAuthor"],
+[data-testid="bookItemYear"] {
+  font-size: 1rem;
+  color: #555;
+  margin-top: 4px;
+}
+
+[data-testid="bookItem"] div {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+[data-testid="bookItem"] button {
+  flex: 1;
+  min-width: 120px;
+  background: #f8bbd0;
+  color: #333;
+}
+
+[data-testid="bookItem"] button:hover {
+  background: #f48fb1;
+  color: white;
+}
+
+/* Dark Mode */
+body.dark-mode {
+  background: linear-gradient(135deg, #2c2c2c, #1e1e1e, #3a2a32);
+  color: #f5f5f5;
+}
+
+body.dark-mode header h1 {
+  color: #ff99bb;
+  text-shadow: 1px 1px 6px rgba(255, 153, 187, 0.3);
+}
+
+body.dark-mode main section {
+  background: rgba(40, 40, 40, 0.9);
+  box-shadow: 0 6px 14px rgba(255, 153, 187, 0.2);
+}
+
+body.dark-mode main h2 {
+  color: #ff99bb;
+  border-left: 5px solid #ff6fa1;
+}
+
+body.dark-mode label {
+  color: #eee;
+}
+
+body.dark-mode input[type="text"],
+body.dark-mode input[type="number"] {
+  background: #2a2a2a;
+  border: 1px solid #555;
+  color: #f5f5f5;
+}
+
+body.dark-mode input:focus {
+  border-color: #ff99bb;
+  box-shadow: 0 0 6px rgba(255, 153, 187, 0.4);
+}
+
+body.dark-mode [data-testid="bookItem"] {
+  background: linear-gradient(135deg, #3a2a32, #2a1e22);
+  border: 1px solid #ff99bb;
+}
+
+body.dark-mode [data-testid="bookItemTitle"] {
+  color: #ff6fa1;
+}
+
+body.dark-mode [data-testid="bookItemAuthor"],
+body.dark-mode [data-testid="bookItemYear"] {
+  color: #ddd;
+}
+
+body.dark-mode [data-testid="bookItem"] button {
+  background: #ff99bb;
+  color: #222;
+}
+
+body.dark-mode [data-testid="bookItem"] button:hover {
+  background: #ff6fa1;
+  color: #fff;
+}
+
+/* Dark Mode Toggle Switch */
+body.dark-mode .slider {
+  background-color: #444;
+}
+
+body.dark-mode .switch input:checked + .slider {
+  background-color: #ff6fa1;
+  box-shadow: 0 0 8px rgba(255, 111, 161, 0.6);
+}
+
